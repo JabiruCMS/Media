@@ -75,7 +75,7 @@ class NestedFoldersCollection extends Collection
      */
     public function listsFlattened(
         $column = 'title',
-        BaseCollection $collection = null,
+        ?BaseCollection $collection = null,
         $level = 0,
         array &$flattened = [],
         $indentChars = null,
@@ -116,7 +116,7 @@ class NestedFoldersCollection extends Collection
      */
     public function listsFlattenedQualified(
         $column = 'title',
-        BaseCollection $collection = null,
+        ?BaseCollection $collection = null,
         $level = 0,
         array &$flattened = [],
         $indentChars = null
