@@ -3,7 +3,7 @@
 return [
     'title' => [
         'media' => 'Media',
-        'edit media' => 'Editovat',
+        'edit media' => 'Upravit',
     ],
     'breadcrumb' => [
         'media' => 'Media',
@@ -36,7 +36,7 @@ return [
     'remove media' => 'Odvybrat soubor',
     'list resource' => 'Seznam souborů',
     'create resource' => 'Přidat soubor',
-    'edit resource' => 'Editovat soubor',
+    'edit resource' => 'Upravit soubor',
     'destroy resource' => 'Smazat soubor',
     'file uploaded' => 'Soubor byl úspěšně nahrán',
     'file too large' => 'Soubor je příliš velký. Maximální velikost: :size MB.',
