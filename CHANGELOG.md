@@ -1,6 +1,6 @@
 # Media Module
 
-## v13.0.1 (unreleased)
+## v13.0.1 (2026-12-30)
  * Czech wording: "Upravit" instead of "Editovat"
 
 ## v13.0 (2026-12-06)
